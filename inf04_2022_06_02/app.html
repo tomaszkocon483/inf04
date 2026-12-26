@@ -1,0 +1,21 @@
+<div class="container">
+    <div class="row">
+        <div class="col">
+            <h2>Liczba kursów {{kursy.length}}</h2>
+            <ol>
+                <li *ngFor="let item of kursy">{{item}}</li>
+            </ol>
+            <form>
+                <div class="form-group">
+                    <label for="imie_nazwisko">Imię i nazwisko</label>
+                    <input class="form-control" type="text" name="imie_nazwisko" id="imie_nazwisko" #imie_nazwisko>
+                </div>
+                <div class="form-group">
+                    <label for="nr_kursu">Numer kursu</label>
+                    <input class="form-control" type="number" name="nr_kursu" id="nr_kursu" #nr_kursu>
+                </div>
+            </form>
+            <button type="button" class="btn btn-primary" (click)="zapiszKurs(imie_nazwisko.value, +nr_kursu.value)">Zapisz do kursu</button>
+        </div>
+    </div>
+</div>
