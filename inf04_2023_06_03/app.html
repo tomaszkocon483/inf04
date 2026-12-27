@@ -1,0 +1,23 @@
+<div class="container">
+    <div class="row">
+        <div class="col">
+            <form>
+                <div class="form-group">
+                    <label for="tytul_filmu">Tytuł filmu</label>
+                    <input type="text" name="tytul_filmu" class="form-control" id="tytul_filmu" #tytul_filmu>
+                </div>
+                  <div class="form-group">
+                    <label for="rodzaj_filmu">Rodzaj</label>
+                    <select name="rodzaj_filmu" id="rodzaj_filmu" class="form-control" #rodzaj_filmu>
+                        <option value=""></option>
+                        <option value="1">Komedia</option>
+                        <option value="2">Obyczajowy</option>
+                        <option value="3">Sensacyjny</option>
+                        <option value="4">Horror</option>
+                    </select>
+                </div>
+            </form>
+            <button type="button" class="btn btn-primary mt-2" (click)="dodajFilm(tytul_filmu.value,+rodzaj_filmu.value)">Dodaj</button>
+        </div>
+    </div>
+</div>
